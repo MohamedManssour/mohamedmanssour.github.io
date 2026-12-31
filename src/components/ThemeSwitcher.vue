@@ -1,35 +1,15 @@
 <script>
+import Icon from './reusable/Icon.vue';
 export default {
-	props: {
-		theme: {
-			type: String,
-			required: true,
-		},
-	},
-	methods: {
-		toggleTheme() {
-			const newTheme = this.theme === 'light' ? 'dark' : 'light';
-			localStorage.setItem('theme', newTheme);
-			this.$emit('theme-changed', newTheme);
-			this.$router.go();
-		},
-	},
+  components: { Icon },
+  props: { theme: { type: String, required: true } },
+  emits: ['theme-changed'],
 };
 </script>
-
 <template>
-	<a href="#" @click.prevent="toggleTheme" aria-label="Theme Switcher">
-		<i
-			v-if="theme === 'light'"
-			data-feather="moon"
-			class="text-liText-ternary-dark hover:text-gray-400 dark:text-liText-ternary-light dark:hover:text-liBorder-primary-light w-5"
-		></i>
-		<i
-			v-else
-			data-feather="sun"
-			class="text-gray-200 hover:text-gray-50 w-5"
-		></i>
-	</a>
+  <button type="button" @click="$emit('theme-changed', theme === 'light' ? 'dark' : 'light')"
+    :aria-label="theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'"
+    class="text-ternary-dark dark:text-ternary-light">
+    <Icon :name="theme === 'light' ? 'moon' : 'sun'" class="w-5 h-5" />
+  </button>
 </template>
-
-

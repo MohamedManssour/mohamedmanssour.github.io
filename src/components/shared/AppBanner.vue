@@ -1,25 +1,6 @@
 <script>
-import feather from 'feather-icons';
-
-export default {
-	name: 'Home',
-	data: () => {
-		return {
-			theme: '',
-		};
-	},
-	created() {
-		this.theme = localStorage.getItem('theme') || 'light';
-	},
-	mounted() {
-		feather.replace();
-		this.theme = localStorage.getItem('theme') || 'light';
-	},
-	updated() {
-		feather.replace();
-	},
-	methods: {},
-};
+import Icon from "../reusable/Icon.vue";
+export default { components: { Icon }, props: { theme: { type: String, default: "light" } } };
 </script>
 
 <template>
@@ -34,21 +15,21 @@ export default {
 				Hi, I am Mohamed Manssour
 			</h1>
 			<p
-				class="font-general-medium mt-2 text-lg sm:text-xl  xl:text-2xl text-center sm:text-left leading-none text-gray-400"
+				class="font-general-medium mt-2 text-lg sm:text-xl  xl:text-2xl text-center sm:text-left leading-snug text-gray-600 dark:text-gray-300"
 			>
-				A Full-Stack Developer & Design Enthusiast
+				IT Student &amp; Aspiring Support Professional
 			</p>
 			<div class="flex justify-center sm:block">
 				<a
 					download="Manssour_Mohamed-resume.pdf"
-					href="https://mohamedmanssour.github.io/files/Manssour_Mohamed-resume.pdf"
+					href="/files/Manssour_Mohamed-resume.pdf"
 					class="flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-indigo-50 focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
 					aria-label="Download Resume"
 				>
-					<i
-						data-feather="arrow-down-circle"
+					<Icon
+						name="arrow-down-circle"
 						class="ml-0 sm:ml-1 mr-2 sm:mr-3 w-5 sm:w-6 duration-100"
-					></i>
+					></Icon>
 					<span
 						class="text-sm sm:text-lg font-general-medium duration-100"
 						>Download CV</span

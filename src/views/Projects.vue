@@ -11,7 +11,7 @@ export default {
 
 <template>
 	<div class="container mx-auto">
-		<ProjectsGrid />
+		<ProjectsGrid heading-tag="h1" />
 	</div>
 </template>
 

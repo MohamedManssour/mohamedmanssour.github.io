@@ -1,45 +1,12 @@
-<script>
-export default {
-	setup() {
-		return {
-			bios: [
-				{
-					id: 1,
-					bio:
-						'Welcome! I am an aspiring full-stack software developer with a deep passion for technology and innovation. Currently advancing my studies at York University, I am pursuing a B.A. in Information Technology, where I am immersing myself in a wide range of programming languages and frameworks. My educational journey has equipped me with expertise in languages such as C#, Python, Java, and JavaScript, and I am proficient in utilizing cutting-edge frameworks like React.js and Node.js.',
-				},
-				{
-					id: 2,
-					bio:
-						'My technical skills extend beyond coding, encompassing tools like Git, GitHub, MongoDB, and MySQL, enabling me to navigate the complexities of modern software development environments effectively. I am also skilled in web technologies like HTML5, CSS3, and SCSS, which allows me to create responsive and visually appealing web interfaces. I am constantly exploring new technologies and techniques to expand my skill set. My goal is to harness the power of programming to develop innovative solutions that address real-world challenges. I am committed to a path of continuous learning and growth, aiming to make significant contributions to the field of software development and leave a mark in the tech world.',
-
-				},
-			],
-		};
-	},
-};
-</script>
-
 <template>
-	<div class="block sm:flex sm:gap-10 mt-10 sm:mt-20">
-		<!-- About profile image -->
-		<div class="w-full sm:w-1/4 mb-7 sm:mb-0">
-			<img
-				src="@/assets/images/profile.jpeg"
-				class="rounded-xl w-96"
-				alt=""
-			/>
-		</div>
-
-		<!-- About details -->
-		<div class="w-full sm:w-3/4 text-left">
-			<p
-				v-for="bio in bios"
-				:key="bio.id"
-				class="font-general-regular mb-4 text-ternary-dark dark:text-ternary-light text-lg"
-			>
-				{{ bio.bio }}
-			</p>
-		</div>
-	</div>
+  <section class="block sm:flex sm:gap-10 mt-10 sm:mt-20">
+    <div class="w-full sm:w-1/4 mb-7 sm:mb-0"><img src="@/assets/images/profile.jpeg" class="rounded-xl w-96" alt="Mohamed Manssour" loading="lazy" /></div>
+    <div class="w-full sm:w-3/4 text-left font-general-regular text-ternary-dark dark:text-ternary-light text-lg leading-relaxed">
+      <h1 class="font-general-semibold text-3xl sm:text-4xl mb-6">About me</h1>
+      <p class="mb-4">I’m Mohamed, an Information Technology student at York University, working toward my B.A. (Honours) with an expected graduation of April 2028. I’m looking for an entry-level IT support or service desk role where I can help people and keep building my technical skills.</p>
+      <p class="mb-4">My work experience has taught me to communicate clearly and take responsibility for the task in front of me. At Menzies, I assisted Flair Airlines passengers at the front desk and boarding gates. At MDR Associates, I worked as a fixed seating installer and led assigned installation projects, coordinating tasks and keeping the on-site crew informed.</p>
+      <p class="mb-4">I’m developing my technical knowledge through coursework and two personal learning projects: SupportDesk, for ticket handling and equipment tracking, and AccessLab, for account lifecycle practice in PowerShell. I’m interested in how reliable systems are built, supported and kept secure.</p>
+      <a href="/files/Manssour_Mohamed-resume.pdf" download class="inline-block mt-3 text-indigo-600 dark:text-indigo-300 font-general-medium hover:underline">Download my résumé &darr;</a>
+    </div>
+  </section>
 </template>

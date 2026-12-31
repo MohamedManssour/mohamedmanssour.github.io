@@ -214,8 +214,13 @@ body {
 }
 
 /* Active class for navigation menu */
-.router-link-active,
-.router-link-exact-active {
+.nav-link.router-link-exact-active {
 	@apply text-indigo-800;
 	@apply text-indigo-600 dark:text-indigo-300;
 }
+
+body { @apply bg-secondary-light dark:bg-primary-dark; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 4px; }
+.skip-link { position: fixed; left: 1rem; top: -6rem; z-index: 100; padding: .75rem 1rem; background: #6366f1; color: white; border-radius: .5rem; }
+.skip-link:focus { top: 1rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
